@@ -1,0 +1,13 @@
+{
+  "name": "llmnesia",
+  "version": "0.1.0",
+  "description": "Recall what was said in past AI chats. Two skills: llmnesia-recall for searching the user's LLMnesia archive of past conversations, and llmnesia-setup for taking a new user from install to a filled archive. The MCP server itself is installed separately with npx -y @llmnesia/mcp@latest install; this plugin does not register it.",
+  "author": {
+    "name": "Keiran",
+    "url": "https://llmnesia.com"
+  },
+  "homepage": "https://llmnesia.com/mcp",
+  "license": "MIT",
+  "keywords": ["memory", "recall", "chat-history", "mcp", "search"],
+  "skills": "./skills"
+}

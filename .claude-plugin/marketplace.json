@@ -1,0 +1,14 @@
+{
+  "name": "llmnesia",
+  "owner": {
+    "name": "Keiran",
+    "url": "https://llmnesia.com"
+  },
+  "plugins": [
+    {
+      "name": "llmnesia",
+      "source": "./",
+      "description": "Recall what was said in past AI chats: skills for searching the user's LLMnesia archive and for first-run setup, plus the one-line MCP install."
+    }
+  ]
+}
