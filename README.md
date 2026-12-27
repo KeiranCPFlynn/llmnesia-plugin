@@ -40,8 +40,11 @@ agent to "set up LLMnesia".
 ### Any agent, with the skills CLI
 
 ```
-npx skills add KeiranCPFlynn/llmnesia-plugin
+npx skills add KeiranCPFlynn/llmnesia-plugin -g
 ```
+
+The `-g` makes the skills available in every project. Leave it off to install
+them only in the folder you are in.
 
 Both commands install the same two skills.
 
